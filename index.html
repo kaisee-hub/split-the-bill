@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Split the Bill</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Split the Bill</h1>
+      <p class="intro">
+        Split a bill and an optional tip evenly between friends.
+      </p>
+      <form id="form">
+        <label for="amount">Bill amount</label
+        ><input id="amount" type="number" min="0" step="0.01" required />
+        <div class="row">
+          <div>
+            <label for="tip">Tip (%)</label
+            ><input
+              id="tip"
+              type="number"
+              min="0"
+              max="100"
+              step="0.1"
+              value="0"
+              required
+            />
+          </div>
+          <div>
+            <label for="people">People</label
+            ><input
+              id="people"
+              type="number"
+              min="1"
+              max="1000"
+              step="1"
+              value="2"
+              required
+            />
+          </div>
+        </div>
+        <div class="actions"><button>Calculate split</button></div>
+      </form>
+      <output id="result" aria-live="polite"
+        >Enter a bill to get started.</output
+      >
+    </main>
+  </body>
+</html>
